@@ -1,0 +1,5 @@
+slot,model,n_actions,fpr_y0,fp_count,fnr_y1,fn_count,accuracy,retail_accuracy,airline_accuracy,mean_prompt_tokens,mean_output_tokens,mean_total_tokens,mean_latency_sec,paper_norm_cost_c,batched_norm_cost_c
+S1,qwen3:8b,528,0.151515,40,0.003788,1,0.922348,0.95082,0.897887,2407.34,23.26,2430.6,1.43,0.1,0.1
+S2,gemma4:e4b,528,0.026515,7,0.011364,3,0.981061,1.0,0.964789,2495.34,26.3,2521.64,0.785,0.1037,0.1037
+S3,ministral-3:8b,528,0.200758,53,0.022727,6,0.888258,0.97541,0.81338,2474.4,31.61,2506.0,1.821,0.1031,0.1031
+S4,claude-sonnet-5-5,528,0.231061,61,0.003788,1,0.882576,0.963115,0.81338,2578.67,71.67,2650.34,0.78,1.2084,0.9738

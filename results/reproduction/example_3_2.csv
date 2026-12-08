@@ -1,0 +1,13 @@
+example,case,metric,paper_value,reproduced_value,abs_error,tolerance,passed
+Example 3.2,Uniform baseline,Referral prob,0.75,0.75,0.0,1e-12,True
+Example 3.2,Uniform baseline,M,0.625,0.625,0.0,1e-12,True
+Example 3.2,Uniform baseline,B,0.375,0.375,0.0,1e-12,True
+Example 3.2,Uniform baseline,Delta_K / c_h,0.0,0.0,0.0,1e-12,True
+Example 3.2,D1-D2 transfer,Referral prob,0.725,0.7250000000000001,1.1102230246251565e-16,1e-12,True
+Example 3.2,D1-D2 transfer,M,0.65,0.65,0.0,1e-12,True
+Example 3.2,D1-D2 transfer,B,0.35,0.35,0.0,1e-12,True
+Example 3.2,D1-D2 transfer,Delta_K / c_h,-0.025,-0.02499999999999991,9.020562075079397e-17,1e-12,True
+Example 3.2,D1-H transfer,Referral prob,0.75,0.75,0.0,1e-12,True
+Example 3.2,D1-H transfer,M,0.6,0.6,0.0,1e-12,True
+Example 3.2,D1-H transfer,B,0.4,0.4,0.0,1e-12,True
+Example 3.2,D1-H transfer,Delta_K / c_h,0.0,0.0,0.0,1e-12,True

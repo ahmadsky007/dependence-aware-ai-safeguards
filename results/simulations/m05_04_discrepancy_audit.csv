@@ -1,0 +1,154 @@
+source,item,metric,exact_value,paper_value,abs_error,round_half_even_4dp,round_half_up_4dp,matches_half_even,matches_half_up,error_category
+M03,Example 3.1 | Case 1 (Supermodular),BLOCK prob P^(1),0.125,0.125,0.0,,,True,True,exact_zero
+M03,Example 3.1 | Case 1 (Supermodular),BLOCK prob P^(2),0.15,0.15,0.0,,,True,True,exact_zero
+M03,Example 3.1 | Case 1 (Supermodular),Referral prob P^(1),0.25,0.25,0.0,,,True,True,exact_zero
+M03,Example 3.1 | Case 1 (Supermodular),Referral prob P^(2),0.275,0.275,0.0,,,True,True,exact_zero
+M03,Example 3.1 | Case 1 (Supermodular),M^(1),0.875,0.875,0.0,,,True,True,exact_zero
+M03,Example 3.1 | Case 1 (Supermodular),M^(2),0.85,0.85,0.0,,,True,True,exact_zero
+M03,Example 3.1 | Case 1 (Supermodular),B^(1),0.125,0.125,0.0,,,True,True,exact_zero
+M03,Example 3.1 | Case 1 (Supermodular),B^(2),0.15,0.15,0.0,,,True,True,exact_zero
+M03,Example 3.1 | Case 1 (Supermodular),Delta_K / c_h (omega=0.5),0.025000000000000022,0.025,2.0816681711721685e-17,,,True,True,machine_eps
+M03,Example 3.1 | Case 2 (Flag-to-review),Referral prob P^(1),0.75,0.75,0.0,,,True,True,exact_zero
+M03,Example 3.1 | Case 2 (Flag-to-review),Referral prob P^(2),0.7250000000000001,0.725,1.1102230246251565e-16,,,True,True,machine_eps
+M03,Example 3.1 | Case 2 (Flag-to-review),Delta_K / c_h (omega=0.5),-0.02499999999999991,-0.025,9.020562075079397e-17,,,True,True,machine_eps
+M03,Example 3.1 | Case 2 (Flag-to-review),Delta_12 G(h=1),-1.0,-1.0,0.0,,,True,True,exact_zero
+M03,Example 3.1 | Case 2 (Flag-to-review),Delta_1H G(d2=0),1.0,1.0,0.0,,,True,True,exact_zero
+M03,Example 3.1 | Case 2 (Flag-to-review),M^(1),0.625,0.625,0.0,,,True,True,exact_zero
+M03,Example 3.1 | Case 2 (Flag-to-review),M^(2),0.65,0.65,0.0,,,True,True,exact_zero
+M03,Example 3.1 | Case 2 (Flag-to-review),B^(1),0.375,0.375,0.0,,,True,True,exact_zero
+M03,Example 3.1 | Case 2 (Flag-to-review),B^(2),0.35,0.35,0.0,,,True,True,exact_zero
+M03,Example 3.2 | Uniform baseline,Referral prob,0.75,0.75,0.0,,,True,True,exact_zero
+M03,Example 3.2 | Uniform baseline,M,0.625,0.625,0.0,,,True,True,exact_zero
+M03,Example 3.2 | Uniform baseline,B,0.375,0.375,0.0,,,True,True,exact_zero
+M03,Example 3.2 | Uniform baseline,Delta_K / c_h,0.0,0.0,0.0,,,True,True,exact_zero
+M03,Example 3.2 | D1-D2 transfer,Referral prob,0.7250000000000001,0.725,1.1102230246251565e-16,,,True,True,machine_eps
+M03,Example 3.2 | D1-D2 transfer,M,0.65,0.65,0.0,,,True,True,exact_zero
+M03,Example 3.2 | D1-D2 transfer,B,0.35,0.35,0.0,,,True,True,exact_zero
+M03,Example 3.2 | D1-D2 transfer,Delta_K / c_h,-0.02499999999999991,-0.025,9.020562075079397e-17,,,True,True,machine_eps
+M03,Example 3.2 | D1-H transfer,Referral prob,0.75,0.75,0.0,,,True,True,exact_zero
+M03,Example 3.2 | D1-H transfer,M,0.6,0.6,0.0,,,True,True,exact_zero
+M03,Example 3.2 | D1-H transfer,B,0.4,0.4,0.0,,,True,True,exact_zero
+M03,Example 3.2 | D1-H transfer,Delta_K / c_h,0.0,0.0,0.0,,,True,True,exact_zero
+M03,Example 3.3 | Theorem 3.4,lambda_A,0.42857142857142866,0.42857142857142855,1.1102230246251565e-16,,,True,True,machine_eps
+M03,Example 3.3 | Theorem 3.4,lambda_B,2.3333333333333335,2.3333333333333335,0.0,,,True,True,exact_zero
+M03,Example 3.3 | Theorem 3.4,reviewer_cost_bound,0.4,0.4,0.0,,,True,True,exact_zero
+M03,Example 3.3 | Model 1,lambda(00),0.19999999999999998,0.19999999999999998,0.0,,,True,True,exact_zero
+M03,Example 3.3 | Model 1,phi_A/s0(00),0.09999999999999999,0.09999999999999999,0.0,,,True,True,exact_zero
+M03,Example 3.3 | Model 1,phi_Q/s0(00),0.18000000000000002,0.18,2.7755575615628914e-17,,,True,True,machine_eps
+M03,Example 3.3 | Model 1,phi_B/s0(00),0.5,0.5,0.0,,,True,True,exact_zero
+M03,Example 3.3 | Model 1,lambda(01),0.6,0.6,0.0,,,True,True,exact_zero
+M03,Example 3.3 | Model 1,phi_A/s0(01),0.3,0.3,0.0,,,True,True,exact_zero
+M03,Example 3.3 | Model 1,phi_Q/s0(01),0.24,0.24,0.0,,,True,True,exact_zero
+M03,Example 3.3 | Model 1,phi_B/s0(01),0.5,0.5,0.0,,,True,True,exact_zero
+M03,Example 3.3 | Model 1,lambda(10),1.0,1.0,0.0,,,True,True,exact_zero
+M03,Example 3.3 | Model 1,phi_A/s0(10),0.5,0.5,0.0,,,True,True,exact_zero
+M03,Example 3.3 | Model 1,phi_Q/s0(10),0.3,0.3,0.0,,,True,True,exact_zero
+M03,Example 3.3 | Model 1,phi_B/s0(10),0.5,0.5,0.0,,,True,True,exact_zero
+M03,Example 3.3 | Model 1,lambda(11),2.9999999999999996,2.9999999999999996,0.0,,,True,True,exact_zero
+M03,Example 3.3 | Model 1,phi_A/s0(11),1.4999999999999998,1.4999999999999998,0.0,,,True,True,exact_zero
+M03,Example 3.3 | Model 1,phi_Q/s0(11),0.5999999999999998,0.5999999999999999,1.1102230246251565e-16,,,True,True,machine_eps
+M03,Example 3.3 | Model 1,phi_B/s0(11),0.5,0.5,0.0,,,True,True,exact_zero
+M03,Example 3.3 | Model 2,lambda(00),0.34693877551020413,0.3469387755102041,5.551115123125783e-17,,,True,True,machine_eps
+M03,Example 3.3 | Model 2,phi_A/s0(00),0.17346938775510207,0.17346938775510207,0.0,,,True,True,exact_zero
+M03,Example 3.3 | Model 2,phi_Q/s0(00),0.20204081632653062,0.20204081632653062,0.0,,,True,True,exact_zero
+M03,Example 3.3 | Model 2,phi_B/s0(00),0.5,0.5,0.0,,,True,True,exact_zero
+M03,Example 3.3 | Model 2,lambda(01),0.2727272727272727,0.2727272727272727,0.0,,,True,True,exact_zero
+M03,Example 3.3 | Model 2,phi_A/s0(01),0.13636363636363635,0.13636363636363635,0.0,,,True,True,exact_zero
+M03,Example 3.3 | Model 2,phi_Q/s0(01),0.19090909090909092,0.1909090909090909,2.7755575615628914e-17,,,True,True,machine_eps
+M03,Example 3.3 | Model 2,phi_B/s0(01),0.5,0.5,0.0,,,True,True,exact_zero
+M03,Example 3.3 | Model 2,lambda(10),1.0,1.0,0.0,,,True,True,exact_zero
+M03,Example 3.3 | Model 2,phi_A/s0(10),0.5,0.5,0.0,,,True,True,exact_zero
+M03,Example 3.3 | Model 2,phi_Q/s0(10),0.3,0.3,0.0,,,True,True,exact_zero
+M03,Example 3.3 | Model 2,phi_B/s0(10),0.5,0.5,0.0,,,True,True,exact_zero
+M03,Example 3.3 | Model 2,lambda(11),2.379310344827586,2.3793103448275863,4.440892098500626e-16,,,True,True,machine_eps
+M03,Example 3.3 | Model 2,phi_A/s0(11),1.189655172413793,1.189655172413793,0.0,,,True,True,exact_zero
+M03,Example 3.3 | Model 2,phi_Q/s0(11),0.5068965517241377,0.5068965517241378,1.1102230246251565e-16,,,True,True,machine_eps
+M03,Example 3.3 | Model 2,phi_B/s0(11),0.5,0.5,0.0,,,True,True,exact_zero
+Table_6,S0,base_M,0.04735200000000009,0.0474,4.7999999999909226e-05,0.0474,0.0474,True,True,rounding_4dp_standard
+Table_6,S0,base_B,0.0036599999999999966,0.0037,4.0000000000003574e-05,0.0037,0.0037,True,True,rounding_4dp_standard
+Table_6,S0,base_K,1.01096,1.011,3.999999999981796e-05,1.011,1.011,True,True,rounding_4dp_standard
+Table_6,S0,base_J,1.5174200000000009,1.5174,2.0000000000797158e-05,1.5174,1.5174,True,True,rounding_4dp_standard
+Table_6,S0,full_M,0.03424000000000001,0.0342,4.000000000000531e-05,0.0342,0.0342,True,True,rounding_4dp_standard
+Table_6,S0,full_B,0.010739999999999972,0.0107,3.999999999997235e-05,0.0107,0.0107,True,True,rounding_4dp_standard
+Table_6,S0,full_K,0.647474,0.6475,2.599999999997049e-05,0.6475,0.6475,True,True,rounding_4dp_standard
+Table_6,S0,full_J,1.0865339999999999,1.0865,3.399999999986747e-05,1.0865,1.0865,True,True,rounding_4dp_standard
+Table_6,S1,base_M,0.041326403521536714,0.0413,2.6403521536710883e-05,0.0413,0.0413,True,True,rounding_4dp_standard
+Table_6,S1,base_B,0.07255894050494782,0.0726,4.1059495052175876e-05,0.0726,0.0726,True,True,rounding_4dp_standard
+Table_6,S1,base_K,0.7778499999999999,0.7779,5.0000000000105516e-05,0.7778,0.7779,False,True,rounding_4dp_half_up_tie
+Table_6,S1,base_J,1.8441444997598975,1.8441,4.4499759897398405e-05,1.8441,1.8441,True,True,rounding_4dp_standard
+Table_6,S1,full_M,0.04878251696216112,0.0488,1.7483037838883497e-05,0.0488,0.0488,True,True,rounding_4dp_standard
+Table_6,S1,full_B,0.022977758619069366,0.023,2.2241380930633492e-05,0.023,0.023,True,True,rounding_4dp_standard
+Table_6,S1,full_K,0.8070768758430698,0.8071,2.3124156930287576e-05,0.8071,0.8071,True,True,rounding_4dp_standard
+Table_6,S1,full_J,1.5017018730363052,1.5017,1.8730363051666643e-06,1.5017,1.5017,True,True,rounding_4dp_standard
+Table_6,S2,base_M,0.03500000000000003,0.035,2.7755575615628914e-17,0.035,0.035,True,True,machine_eps
+Table_6,S2,base_B,0.025000000000000022,0.025,2.0816681711721685e-17,0.025,0.025,True,True,machine_eps
+Table_6,S2,base_K,2.0,2.0,0.0,2.0,2.0,True,True,exact_zero
+Table_6,S2,base_J,2.5750000000000006,2.575,4.440892098500626e-16,2.575,2.575,True,True,machine_eps
+Table_6,S2,full_M,0.04895610434111016,0.049,4.389565888984065e-05,0.049,0.049,True,True,rounding_4dp_standard
+Table_6,S2,full_B,0.010532642345394527,0.0105,3.264234539452661e-05,0.0105,0.0105,True,True,rounding_4dp_standard
+Table_6,S2,full_K,1.5555271287557004,1.5555,2.7128755700323026e-05,1.5555,1.5555,True,True,rounding_4dp_standard
+Table_6,S2,full_J,2.139881953275353,2.1399,1.8046724647113876e-05,2.1399,2.1399,True,True,rounding_4dp_standard
+Table_6,S3,base_M,0.023349554254115557,0.0233,4.955425411555525e-05,0.0233,0.0233,True,True,rounding_4dp_standard
+Table_6,S3,base_B,0.06576104099723423,0.0658,3.8959002765764916e-05,0.0658,0.0658,True,True,rounding_4dp_standard
+Table_6,S3,base_K,0.7778499999999999,0.7779,5.0000000000105516e-05,0.7778,0.7779,False,True,rounding_4dp_half_up_tie
+Table_6,S3,base_J,1.6031949115162636,1.6032,5.088483736370719e-06,1.6032,1.6032,True,True,rounding_4dp_standard
+Table_6,S3,full_M,0.029728602161938913,0.0297,2.8602161938912768e-05,0.0297,0.0297,True,True,rounding_4dp_standard
+Table_6,S3,full_B,0.03261719049952694,0.0326,1.7190499526940906e-05,0.0326,0.0326,True,True,rounding_4dp_standard
+Table_6,S3,full_K,0.7831301533680057,0.7831,3.015336800571422e-05,0.7831,0.7831,True,True,rounding_4dp_standard
+Table_6,S3,full_J,1.3739708894831373,1.374,2.9110516862829172e-05,1.374,1.374,True,True,rounding_4dp_standard
+Table_6,S4,base_M,0.04595168707871662,0.046,4.831292128337772e-05,0.046,0.046,True,True,rounding_4dp_standard
+Table_6,S4,base_B,0.06931943170741528,0.0693,1.9431707415279442e-05,0.0693,0.0693,True,True,rounding_4dp_standard
+Table_6,S4,base_K,0.7778499999999999,0.7779,5.0000000000105516e-05,0.7778,0.7779,False,True,rounding_4dp_half_up_tie
+Table_6,S4,base_J,1.8612417561539036,1.8612,4.175615390367149e-05,1.8612,1.8612,True,True,rounding_4dp_standard
+Table_6,S4,full_M,0.0485418771039544,0.0485,4.1877103954396366e-05,0.0485,0.0485,True,True,rounding_4dp_standard
+Table_6,S4,full_B,0.03851610808140149,0.0385,1.6108081401490504e-05,0.0385,0.0385,True,True,rounding_4dp_standard
+Table_6,S4,full_K,0.7616984639268867,0.7617,1.5360731133728933e-06,0.7617,0.7617,True,True,rounding_4dp_standard
+Table_6,S4,full_J,1.593762207699044,1.5938,3.779230095601882e-05,1.5938,1.5938,True,True,rounding_4dp_standard
+Table_6,S5,base_M,0.03500000000000003,0.035,2.7755575615628914e-17,0.035,0.035,True,True,machine_eps
+Table_6,S5,base_B,0.025000000000000022,0.025,2.0816681711721685e-17,0.025,0.025,True,True,machine_eps
+Table_6,S5,base_K,2.0,2.0,0.0,2.0,2.0,True,True,exact_zero
+Table_6,S5,base_J,2.5750000000000006,2.575,4.440892098500626e-16,2.575,2.575,True,True,machine_eps
+Table_6,S5,full_M,0.0489891474981323,0.049,1.0852501867698872e-05,0.049,0.049,True,True,rounding_4dp_standard
+Table_6,S5,full_B,0.010219156935339146,0.0102,1.9156935339145753e-05,0.0102,0.0102,True,True,rounding_4dp_standard
+Table_6,S5,full_K,1.5549861246778813,1.555,1.3875322118606093e-05,1.555,1.555,True,True,rounding_4dp_standard
+Table_6,S5,full_J,2.136850012077257,2.1369,4.9987922742911195e-05,2.1369,2.1369,True,True,rounding_4dp_standard
+Table_6,S6,base_M,0.03445502116036736,0.0345,4.4978839632642265e-05,0.0345,0.0345,True,True,rounding_4dp_standard
+Table_6,S6,base_B,0.0651130042564223,0.0651,1.3004256422297078e-05,0.0651,0.0651,True,True,rounding_4dp_standard
+Table_6,S6,base_K,0.7778499999999999,0.7779,5.0000000000105516e-05,0.7778,0.7779,False,True,rounding_4dp_half_up_tie
+Table_6,S6,base_J,1.7084172499114743,1.7084,1.724991147433741e-05,1.7084,1.7084,True,True,rounding_4dp_standard
+Table_6,S6,full_M,0.043163034258214696,0.0432,3.6965741785306705e-05,0.0432,0.0432,True,True,rounding_4dp_standard
+Table_6,S6,full_B,0.02750768492010358,0.0275,7.684920103580989e-06,0.0275,0.0275,True,True,rounding_4dp_standard
+Table_6,S6,full_K,0.7842730859703397,0.7843,2.691402966026324e-05,0.7843,0.7843,True,True,rounding_4dp_standard
+Table_6,S6,full_J,1.4634725928334191,1.4635,2.7407166580895037e-05,1.4635,1.4635,True,True,rounding_4dp_standard
+Table_6,S7,base_M,0.029116444092669225,0.0291,1.6444092669223864e-05,0.0291,0.0291,True,True,rounding_4dp_standard
+Table_6,S7,base_B,0.07611925135640696,0.0761,1.925135640695741e-05,0.0761,0.0761,True,True,rounding_4dp_standard
+Table_6,S7,base_K,0.7778499999999999,0.7779,5.0000000000105516e-05,0.7778,0.7779,False,True,rounding_4dp_half_up_tie
+Table_6,S7,base_J,1.754087703134355,1.7541,1.229686564507837e-05,1.7541,1.7541,True,True,rounding_4dp_standard
+Table_6,S7,full_M,0.04182272386913821,0.0418,2.2723869138215058e-05,0.0418,0.0418,True,True,rounding_4dp_standard
+Table_6,S7,full_B,0.0388497679453097,0.0388,4.976794530969775e-05,0.0388,0.0388,True,True,rounding_4dp_standard
+Table_6,S7,full_K,0.6193844138815392,0.6194,1.5586118460753084e-05,0.6194,0.6194,True,True,rounding_4dp_standard
+Table_6,S7,full_J,1.3872595640807086,1.3873,4.043591929137058e-05,1.3873,1.3873,True,True,rounding_4dp_standard
+Table_7,S0,full_M,0.0017951999999999996,0.0018,4.8000000000003335e-06,0.0018,0.0018,True,True,rounding_4dp_standard
+Table_7,S0,full_K,1.4019880000000002,1.402,1.1999999999678934e-05,1.402,1.402,True,True,rounding_4dp_standard
+Table_7,S0,ind_M,0.0017951999999999996,0.0018,4.8000000000003335e-06,0.0018,0.0018,True,True,rounding_4dp_standard
+Table_7,S1,full_M,0.017601284216364865,0.0176,1.2842163648642269e-06,0.0176,0.0176,True,True,rounding_4dp_standard
+Table_7,S1,full_K,1.978,1.978,0.0,1.978,1.978,True,True,exact_zero
+Table_7,S1,ind_M,0.01888702358931136,0.0189,1.2976410688640694e-05,0.0189,0.0189,True,True,rounding_4dp_standard
+Table_7,S2,full_M,0.027104481980057438,0.0271,4.481980057438606e-06,0.0271,0.0271,True,True,rounding_4dp_standard
+Table_7,S2,full_K,1.978,1.978,0.0,1.978,1.978,True,True,exact_zero
+Table_7,S2,ind_M,0.03816472391416486,0.0382,3.527608583513836e-05,0.0382,0.0382,True,True,rounding_4dp_standard
+Table_7,S3,full_M,0.0053992031960778215,0.0054,7.968039221787834e-07,0.0054,0.0054,True,True,rounding_4dp_standard
+Table_7,S3,full_K,1.3451279878273716,1.3451,2.7987827371678264e-05,1.3451,1.3451,True,True,rounding_4dp_standard
+Table_7,S3,ind_M,0.0053992031960778215,0.0054,7.968039221787834e-07,0.0054,0.0054,True,True,rounding_4dp_standard
+Table_7,S4,full_M,0.020089326494381225,0.0201,1.0673505618775253e-05,0.0201,0.0201,True,True,rounding_4dp_standard
+Table_7,S4,full_K,1.978,1.978,0.0,1.978,1.978,True,True,exact_zero
+Table_7,S4,ind_M,0.023530974447539717,0.0235,3.0974447539716676e-05,0.0235,0.0235,True,True,rounding_4dp_standard
+Table_7,S5,full_M,0.02787875145993563,0.0279,2.1248540064369714e-05,0.0279,0.0279,True,True,rounding_4dp_standard
+Table_7,S5,full_K,1.978,1.978,0.0,1.978,1.978,True,True,exact_zero
+Table_7,S5,ind_M,0.03795012420002085,0.038,4.9875799979150204e-05,0.038,0.038,True,True,rounding_4dp_standard
+Table_7,S6,full_M,0.011157385895180878,0.0112,4.261410481912198e-05,0.0112,0.0112,True,True,rounding_4dp_standard
+Table_7,S6,full_K,1.3569488805416723,1.3569,4.88805416722915e-05,1.3569,1.3569,True,True,rounding_4dp_standard
+Table_7,S6,ind_M,0.011157385895180878,0.0112,4.261410481912198e-05,0.0112,0.0112,True,True,rounding_4dp_standard
+Table_7,S7,full_M,0.008980628065242802,0.009,1.937193475719766e-05,0.009,0.009,True,True,rounding_4dp_standard
+Table_7,S7,full_K,1.978,1.978,0.0,1.978,1.978,True,True,exact_zero
+Table_7,S7,ind_M,0.01443432857845474,0.0144,3.432857845474084e-05,0.0144,0.0144,True,True,rounding_4dp_standard

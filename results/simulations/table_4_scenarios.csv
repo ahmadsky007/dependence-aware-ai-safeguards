@@ -1,0 +1,9 @@
+scenario,copula,tau_0,tau_1,parameterization,description
+S0,Independence,0.0,0.0,C_y(u) = prod_j u_j,Mutual conditional independence baseline
+S1,Gaussian,0.3,0.3,rho_0=rho_1=0.453990,Symmetric homogeneous Gaussian copula (tau=0.30)
+S2,Gaussian,0.1,0.5,"rho_0=0.156434, rho_1=0.707107","Stronger unsafe dependence (tau_0=0.10, tau_1=0.50)"
+S3,Gaussian,0.5,0.1,"rho_0=0.707107, rho_1=0.156434","Stronger safe dependence (tau_0=0.50, tau_1=0.10)"
+S4,Student-t5,0.3,0.3,"df=5, rho_0=rho_1=0.453990",Symmetric tail-dependent Student-t copula (nu=5)
+S5,Clayton,0.3,0.3,theta_0=theta_1=0.857143,Lower-tail dependent Clayton copula (joint-allow clustering)
+S6,Gumbel,0.3,0.3,theta_0=theta_1=1.428571,Upper-tail dependent Gumbel copula (joint-block clustering)
+S7,Gaussian factor,,,"b0=(0.80,0.70,0.30,0.55), b1=(0.35,0.85,0.75,0.45)",Pair-specific 1-factor Gaussian copula

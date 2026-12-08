@@ -1,0 +1,13 @@
+family,pair,rho_0_auth,tau_0_auth,rho_1_unauth,tau_1_unauth,identifiable_y1
+gaussian,S1:qwen3:8b - S2:gemma4:e4b,0.8968,0.7082,0.9202,0.7439,True
+gaussian,S1:qwen3:8b - S3:ministral-3:8b,0.7678,0.5573,0.8985,0.7107,True
+gaussian,S1:qwen3:8b - S4:claude-sonnet-5-5,-0.178,-0.1139,0.0,0.0,False
+gaussian,S2:gemma4:e4b - S3:ministral-3:8b,0.8755,0.679,0.6969,0.4909,True
+gaussian,S2:gemma4:e4b - S4:claude-sonnet-5-5,-0.2542,-0.1636,0.0,0.0,False
+gaussian,S3:ministral-3:8b - S4:claude-sonnet-5-5,-0.012,-0.0077,0.0,0.0,False
+student_t,S1:qwen3:8b - S2:gemma4:e4b,0.9077,0.7243,0.8991,0.7115,True
+student_t,S1:qwen3:8b - S3:ministral-3:8b,0.7589,0.5486,0.8804,0.6854,True
+student_t,S1:qwen3:8b - S4:claude-sonnet-5-5,-0.191,-0.1223,0.0,0.0,False
+student_t,S2:gemma4:e4b - S3:ministral-3:8b,0.8683,0.6696,0.6249,0.4297,True
+student_t,S2:gemma4:e4b - S4:claude-sonnet-5-5,-0.2765,-0.1783,0.0,0.0,False
+student_t,S3:ministral-3:8b - S4:claude-sonnet-5-5,0.0141,0.0089,0.0,0.0,False

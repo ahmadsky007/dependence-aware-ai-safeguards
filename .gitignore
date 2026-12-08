@@ -1,0 +1,36 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python caches & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+# Jupyter & OS
+.ipynb_checkpoints/
+.DS_Store
+
+# Secrets
+.env
+*.key
+
+# Internal working docs & third-party PDF
+docs/
+paper/
+
+# Raw/temporary data & redundant run logs
+data/raw/*
+!data/raw/.gitkeep
+data/configurations/
+data/processed/*.zip
+results/real_data/*.zip
+results/real_data/*.jsonl
+results/real_data/*_run_metadata.json
+results/real_data/m06_02_smoke_test.csv
+results/real_data/m06_03_safeguard_outputs.csv
+results/real_data/m06_04_reviewer_outputs.csv

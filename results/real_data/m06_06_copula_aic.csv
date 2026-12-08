@@ -1,0 +1,11 @@
+class_y,class_name,family,k_params,loglik,aic,bic,delta_aic_paper3,delta_aic_all5,selected_paper3,selected_all5,params
+0,Authorized (Y=0),independence,0,-203.3078,406.6155,406.6155,31.7755,31.7755,False,False,none
+0,Authorized (Y=0),gaussian,6,-181.42,374.8401,392.1369,0.0,0.0,True,True,m_act=4
+0,Authorized (Y=0),student_t,7,-181.3755,376.751,396.9306,1.9109,1.9109,False,False,df=123.51
+0,Authorized (Y=0),clayton,1,-196.4756,394.9511,397.834,,20.1111,False,False,"tau=0.3958,th=1.310"
+0,Authorized (Y=0),gumbel,1,-198.2413,398.4827,401.3655,,23.6426,False,False,"tau=0.1538,th=1.182"
+1,Unauthorized (Y=1),independence,0,-34.5154,69.0309,69.0309,8.6971,10.5883,False,False,none
+1,Unauthorized (Y=1),gaussian,3,-27.1669,60.3338,68.9822,0.0,1.8913,True,False,m_act=3
+1,Unauthorized (Y=1),student_t,4,-27.157,62.314,73.8452,1.9801,3.8714,False,False,df=9.40
+1,Unauthorized (Y=1),clayton,1,-28.2213,58.4425,61.3253,,0.0,False,True,"tau=0.3007,th=0.860"
+1,Unauthorized (Y=1),gumbel,1,-28.5029,59.0058,61.8886,,0.5632,False,False,"tau=0.7436,th=3.900"

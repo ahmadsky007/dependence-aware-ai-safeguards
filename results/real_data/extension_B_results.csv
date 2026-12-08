@@ -1,0 +1,12 @@
+method,opt_feasible_of37,infeasible_rate,eval_feasible_of37,eval_violation_rate_among_opt,ucb_coverage_among_opt,mean_eval_J_on_opt_J,mean_eval_K_on_opt_J,mean_eval_M_on_opt_M,s01_opt_feasible,s01_policy,s01_eval_J,s01_eval_feasible
+independence,37,0.0,29,0.2162,0.0,0.7308,0.3174,0.0,True,"S_sel(F=(1,2,3),h=4;B={110,111},Q={011,101})",0.688905,True
+gaussian_copula,37,0.0,28,0.2432,0.0,0.8489,0.3252,0.0,True,"S_sel(F=(1,2),h=4;B={11},Q={01,10})",0.736059,True
+direct_empirical,37,0.0,33,0.1081,0.0,0.7977,0.3334,0.0,True,"S_sel(F=(1,2),h=4;B={11},Q={10})",0.651147,True
+eb_indep_cv,37,0.0,28,0.2432,0.0541,0.749,0.3001,0.0,True,"S_sel(F=(1,2),h=4;B={11},Q={01,10})",0.736059,True
+direct_ucb_boot_d05,33,0.1081,32,0.0303,0.1515,0.8098,0.3409,0.0,True,"S_sel(F=(1,2),h=4;B={11},Q={10})",0.651147,True
+direct_ucb_cp_d10,33,0.1081,32,0.0303,0.7879,0.8098,0.3409,0.0,True,"S_sel(F=(1,2),h=4;B={11},Q={10})",0.651147,True
+direct_ucb_cp_d05,30,0.1892,30,0.0,0.8,0.8521,0.3326,0.0,True,"S_sel(F=(1,2),h=4;B={11},Q={10})",0.651147,True
+direct_ucb_sim_d05,30,0.1892,30,0.0,1.0,1.681,0.8167,0.0019,True,C(1;4),1.501711,True
+copula_ucb_cp_d10,33,0.1081,28,0.1515,0.1212,0.8556,0.33,0.0,True,"S_sel(F=(1,2),h=4;B={11},Q={01,10})",0.736059,True
+copula_ucb_cp_d05,31,0.1622,29,0.0645,0.0968,0.9148,0.3336,0.0009,True,"S_sel(F=(1,2),h=4;B={11},Q={01,10})",0.736059,True
+direct_split_certify_d10,3,0.9189,3,0.0,0.6667,0.7361,0.2815,0.0,False,INFEASIBLE,,False
